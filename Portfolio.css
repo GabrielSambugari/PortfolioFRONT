@@ -7,7 +7,8 @@
 
 body {
   min-height: 100vh;
-  background-color: 	#080D50;
+  background-color: 	#e3e4e9;
+
 
   
   font-family: "Itim", "Comic Sans MS", cursive, sans-serif;
@@ -26,12 +27,16 @@ body {
 
 .header-topo a {
   list-style: none;
-   color: #ffffff;         
+   color: #0f0f0f;         
   text-decoration: none;   
   font-size: 18px;
   padding: 8px 4px;
   border-bottom: 2px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  transition: color 0.5s ease, border-color 0.5s ease;
+}
+.header-topo a:hover {
+  color: #0a84ff;
+  border-color: #0a84ff;
 }
 
 header ul{
@@ -55,12 +60,14 @@ header li{
   margin: 50px;
   font-size: 20px;
   letter-spacing: 0.5px;
+  color: rgb(0, 0, 0);
 }
 
 
 .conteudo {
-  margin-top: 60px;
+  margin-top: 40px;
   padding-left: 5px;
+
 }
 
 
@@ -72,14 +79,14 @@ header li{
   flex-direction: column;   
   align-items: center ;
   gap: 10px;
-  padding: 40px 50px;
+  padding: 10px 50px;
   justify-content: center;
-  color: white;
+
   box-sizing: border-box;
- max-width: 500px;   /* largura máxima, ajuste como quiser */
-  margin: 70px auto;  /* centraliza e dá espaço em cima e embaixo */
+ max-width: 400px;  
+  margin: 70px auto;  
   border-radius: 28px;
-  background-color: #654dfd;
+  background-color: #1e64cc9c;
 
 }
 
@@ -106,7 +113,7 @@ header li{
       border-radius: 20px;
       background-color: rgba(10, 132, 255, 0.15);
       border: 1px solid rgba(10, 132, 255, 0.4);
-      color: #dbe8ff;
+      
       transition: background-color 0.2s ease, transform 0.2s ease;
     }
 
@@ -122,6 +129,7 @@ header li{
   line-height: 1.5;
   letter-spacing: 0.5px;
   margin: 50px  ;
+  color: rgb(0, 0, 0);
   
 }
 
@@ -152,14 +160,17 @@ header li{
   gap: 30px;
   max-width: 800px;
   margin: 0 auto;
-  color: white;
+
 }
 h3{
   display: flex ;
    justify-content: center;
    padding: 30px;
-   color: white;
+   color: rgb(7, 7, 7);
   
+}
+h2{
+  color: rgb(0, 0, 0);
 }
 
 .card {
@@ -174,22 +185,25 @@ h3{
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 10px;
-  color: #f3f3f5 ;
+  color: #080808 ;
+}
+li{
+  color: rgb(255, 255, 255);
 }
 
 .card,p {
   font-size: 12px;
-  color: white;
+  color: rgb(255, 255, 255);
 }
 
 .ingles {
-  background-color:#4f1ecc;
+  background-color:#1e64cc9c;
 
   
 }
 
 .cib {
-  background-color: #4f1ecc;
+  background-color: #1e64cc9c;
 }
 
 @media (max-width: 700px) {
@@ -208,18 +222,23 @@ h3{
     .topo {
   
      justify-content: center;
+     color: rgb(0, 0, 0);
+      text-align: center;
+      margin-bottom: 40px;
     }
 
     .topo h2 {
       font-size: 28px;
       font-weight: 700;
       margin-bottom: 14px;
+      color: rgb(0, 0, 0);
     }
 
     .topo p {
       font-size: 13px;
       line-height: 1.6;
       opacity: 0.9;
+      
     }
 
 
@@ -231,8 +250,7 @@ h3{
 
   
     .card-projeto  {
-      background: #4f1ecc;
-      color: var(--texto-card);
+      background: #1e64cc9c;
       border-radius: 6px;
       overflow: hidden;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
@@ -245,13 +263,10 @@ h3{
       box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
     }
 
-    .imagem {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      display: block;
-    }
-
+.img-1, .img-2, .img-3, .img-4, .img-5 ,.img-6 {
+  height: 200px;
+  width: 100%;
+}
     .corpo {
       padding: 18px 16px 16px;
     }
@@ -265,7 +280,7 @@ h3{
     .corpo p {
       font-size: 11px;
       line-height: 1.6;
-      color: var(--texto-suave);
+     
       margin-bottom: 18px;
     }
 
@@ -286,24 +301,16 @@ h3{
     }
 
     .botao:hover {
-      background-color: rgb(91, 91, 241);
+      background-color: #0948a7e3;
       color: #ffffff;
     }
 
     .linguagem {
       font-size: 10px;
       font-weight: 500;
-      color: var(--azul-link);
+      color: black;
       padding-right: 10px;
     }
-
-    /* Imagens de exemplo (troque por <img> depois) */
-    .img-1 { background: linear-gradient(120deg, #e4dcdc 0%, #e7a3ab 45%, #ff6b4a 100%); }
-    .img-2 { background: linear-gradient(135deg, #15202a, #1d2f3d); }
-    .img-3 { background: linear-gradient(135deg, #dfe2e7, #8d949e 60%, #2b3038); }
-    .img-4 { background: linear-gradient(135deg, #c4b49f, #6e5f4d); }
-    .img-5 { background: linear-gradient(180deg, #8fcf4a 72%, #f2ee4a 72%); }
-    .img-6 { background: linear-gradient(135deg, #cfcfea, #9a9ad0 60%, #6a5fb5); }
 
     @media (max-width: 800px) {
       .grade { grid-template-columns: repeat(2, 1fr); }
