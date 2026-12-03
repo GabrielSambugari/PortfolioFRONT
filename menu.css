@@ -9,17 +9,13 @@ body{
 }
 
 header{
-    display: flex ;
-    justify-content: space-around;
     width: 100%;
     padding: 20px;
     position: fixed;
-    z-index: 1;
     font-size: 18px;
     font-weight: 700;
     line-height: 180%;
-    background-color: rgba(124, 121, 121, 0.144);
-  
+    background-color: rgba(124, 121, 121, 0.144);  
    
 }
 header:hover{
@@ -30,16 +26,23 @@ header:hover{
 }
 ul{
     display: flex;
-    width: 50vw;
-    justify-content: space-evenly;
+    justify-content:space-evenly ;
+    align-items: center;
+    
 }
 
 li{
+   
     list-style: none;
+    padding: 10px;
+    
 }
 a{
     text-decoration: none;
     color: rgb(0, 0, 0); 
+
+    
+
 }
 
 a:hover{
