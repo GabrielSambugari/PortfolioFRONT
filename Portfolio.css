@@ -1,330 +1,370 @@
+/* ==========================================================================
+   1. VARIÁVEIS E RESET GLOBAL
+   ========================================================================== */
+:root {
+  --cor-fundo: #e3e4e9;
+  --cor-card: #1e64cc9c;
+  --cor-destaque: #0a84ff;
+  --cor-destaque-hover: #0948a7e3;
+  --cor-texto-escuro: #080808;
+  --cor-texto-claro: #ffffff;
+  --sombra-hover: 0 12px 24px rgba(0, 0, 0, 0.35);
+  --transicao-padrao: 0.25s ease;
+}
+
 * {
   margin: 0;
   box-sizing: border-box;
-
 }
-
 
 body {
   min-height: 100vh;
-  background-color: 	#e3e4e9;
-
-
-  
+  background-color: var(--cor-fundo);
   font-family: "Itim", "Comic Sans MS", cursive, sans-serif;
+  color: var(--cor-texto-escuro);
 }
 
+/* Títulos de seção globais (evita conflito com títulos dentro de cards) */
+body > h3,
+.tecnologia h3 {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  color: #070707;
+}
 
+/* ==========================================================================
+   2. LAYOUT PRINCIPAL E CABEÇALHO
+   ========================================================================== */
 .container {
   max-width: 951px;
   margin: 0 auto;
   padding: 30px 40px 60px;
-  justify-content: center;
-  color: white;
 }
 
+.menu-mobile {
+  display: none;
+}
 
+.header-topo ul {
+  display: flex;
+  width: 50vw;
+  justify-content: space-evenly;
+  list-style: none;
+  padding: 0;
+}
 
 .header-topo a {
-  list-style: none;
-   color: #0f0f0f;         
-  text-decoration: none;   
+  color: #0f0f0f;
+  text-decoration: none;
   font-size: 18px;
   padding: 8px 4px;
   border-bottom: 2px solid transparent;
   transition: color 0.5s ease, border-color 0.5s ease;
 }
+
 .header-topo a:hover {
-  color: #0a84ff;
-  border-color: #0a84ff;
+  color: var(--cor-destaque);
+  border-color: var(--cor-destaque);
 }
 
-header ul{
-    display: flex;
-    width: 50vw;
-    justify-content: space-evenly;
-  
-}
-header li{
-  list-style: none;
-}
+/* ==========================================================================
+   3. APRESENTAÇÃO (HERO)
+   ========================================================================== */
+.conteudo {
+  margin-top: 90px;
+  padding-left: 5px;
 
+}
 
 .avatar {
   width: 80px;
   height: auto;
-  margin-left: 50px;
-  margin-top: 100px;
+  margin: 100px 0 0 50px;
 }
-
 
 .saudacao {
   margin: 50px;
   font-size: 20px;
   letter-spacing: 0.5px;
-  color: rgb(0, 0, 0);
+  color: var(--cor-texto-escuro);
 }
-
-
-.conteudo {
-  margin-top: 40px;
-  padding-left: 5px;
-
-}
-
-
-
-    .Habilidades {
-  display: flex;
-  flex-direction: column;   
-  align-items: center ;
-  gap: 10px;
-  padding: 10px 50px;
-  justify-content: center;
-
-  box-sizing: border-box;
- max-width: 400px;  
-  margin: 70px auto;  
-  border-radius: 28px;
-  background-color: #1e64cc9c;
-
-}
-.Habilidades:hover{
-    transform: translateY(-5px);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
-
-}
-
-.Habilidades h2 {
-  font-size: 26px;
-}
-
-.Habilidades ul {
-  padding-left: 22px;       
-  line-height: 1.8;
-}
-
-  .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-    }
-
-    .tag {
-      font-size: 12px;
-      font-weight: 500;
-      padding: 8px 14px;
-      border-radius: 20px;
-      background-color: rgba(10, 132, 255, 0.15);
-      border: 1px solid rgba(10, 132, 255, 0.4);
-      
-      transition: background-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .tag:hover {
-      background-color: rgba(10, 132, 255, 0.35);
-      transform: translateY(-2px);
-    }
 
 .descricao {
-  margin-top: 22px;
-  margin-left: 18px;
+  margin: 22px 50px 50px 18px; /* Corrigido: antes era sobrescrito por margin: 50px */
   font-size: 19px;
   line-height: 1.5;
   letter-spacing: 0.5px;
-  margin: 50px  ;
-  color: rgb(0, 0, 0);
-  
+  color: var(--cor-texto-escuro);
 }
 
-
-
-@media (max-width: 700px) {
-  .topo {
-    flex-direction: column;
-    gap: 20px;
-    padding-left: 0;
-    text-align: center;
-  }
-
-
-  .titulo {
-    font-size: 32px;
-  }
-
-  .descricao,
-  .bio {
-    margin-left: 0;
-    font-size: 17px;
-  }
+/* ==========================================================================
+   4. HABILIDADES
+   ========================================================================== */
+.Habilidades {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 300px;
+  margin: 70px auto;
+  padding: 20px 50px;
+  border-radius: 28px;
+  background-color: var(--cor-card);
+  transition: transform var(--transicao-padrao), box-shadow var(--transicao-padrao);
 }
 
+.Habilidades:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-hover);
+}
+
+.Habilidades h2 {
+  font-size: 20px;
+  color: var(--cor-texto-escuro);
+}
+
+.Habilidades ul {
+  padding-left: 22px;
+  line-height: 1.8;
+}
+
+.Habilidades li {
+  color: var(--cor-texto-claro);
+}
+
+/* ==========================================================================
+   5. EXPERIÊNCIAS (CARDS)
+   ========================================================================== */
 .cards {
   display: flex;
   gap: 30px;
   max-width: 800px;
   margin: 0 auto;
-
-}
-h3{
-  display: flex ;
-   justify-content: center;
-   padding: 30px;
-   color: rgb(7, 7, 7);
-  
-}
-h2{
-  color: rgb(0, 0, 0);
 }
 
 .card {
   flex: 1;
-  height: 150px;
+  min-height: 150px; /* min-height evita que o texto vaze em telas menores */
   border-radius: 18px;
   padding: 30px;
-
+  transition: transform var(--transicao-padrao), box-shadow var(--transicao-padrao);
 }
 
-.card,h2 {
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-hover);
+}
+
+/* Corrigido: espaço em vez de vírgula para aplicar só dentro de .card */
+.card h2 {
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 10px;
-  color: #080808 ;
-}
-li{
-  color: rgb(255, 255, 255);
+  color: var(--cor-texto-escuro);
 }
 
-.card,p {
-  font-size: 12px;
-  color: rgb(255, 255, 255);
-}
-
-.ingles {
-  background-color:#1e64cc9c;
-
-  
-}
-.cib p{
+.card p {
   font-size: 13px;
-}
-.cib {
-  background-color: #1e64cc9c;
-  
+  color: var(--cor-texto-claro);
 }
 
-@media (max-width: 700px) {
-  .cards {
-    flex-direction: column;
+.ingles,
+.cib {
+  background-color: var(--cor-card);
+}
+
+/* ==========================================================================
+   6. TECNOLOGIAS E TAGS
+   ========================================================================== */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background-color: rgba(10, 132, 255, 0.15);
+  border: 1px solid rgba(10, 132, 255, 0.4);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.tag:hover {
+  background-color: rgba(10, 132, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   7. PROJETOS
+   ========================================================================== */
+.projetos {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+}
+
+.topo {
+  color: var(--cor-texto-escuro);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.topo h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.topo p {
+  font-size: 13px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.card-projeto {
+  background: var(--cor-card);
+  border-radius: 6px;
+  overflow: hidden;
+  color: var(--cor-texto-claro);
+  transition: transform var(--transicao-padrao), box-shadow var(--transicao-padrao);
+}
+
+.card-projeto:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-hover);
+}
+
+/* Substitui .img-1 até .img-6 e evita distorção com object-fit */
+.card-projeto img {
+  display: block;
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.corpo {
+  padding: 18px 16px 16px;
+}
+
+.corpo h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--cor-texto-claro);
+}
+
+.corpo p {
+  font-size: 12px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.botao {
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--cor-texto-claro);
+  border-radius: 3px;
+  padding: 8px 14px;
+  text-decoration: none;
+  color: var(--cor-texto-claro);
+  transition: background-color 0.2s ease;
+}
+
+.botao:hover {
+  background-color: var(--cor-destaque-hover);
+  color: var(--cor-texto-claro);
+}
+
+.linguagem {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--cor-texto-escuro);
+  padding-right: 10px;
+}
+
+
+@media (min-width:701px ) and (max-width:1024px){
+ .menu-web {
+    display: none;
+  }
+
+  .menu-mobile {
+    display: block;
+    
+  }
+
+  
+  .header-topo .menu-mobile a {
+    font-size: 48px; 
+    border-bottom: none;
+  }
+
+  .header-topo ul {
+    width: 100%;
   }
 }
 
-.projetos {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 40px 24px 60px;
-    }
+@media (max-width: 700px) {
+  .menu-web {
+    display: none;
+  }
 
-   
-    .topo {
-  
-     justify-content: center;
-     color: rgb(0, 0, 0);
-      text-align: center;
-      margin-bottom: 40px;
-    }
+  .menu-mobile {
+    display: block;
 
-    .topo h2 {
-      font-size: 28px;
-      font-weight: 700;
-      margin-bottom: 14px;
-      color: rgb(0, 0, 0);
-    }
+  }
 
-    .topo p {
-      font-size: 13px;
-      line-height: 1.6;
-      opacity: 0.9;
-      
-    }
+  .header-topo .menu-mobile a {
+    font-size: 48px; 
+    border-bottom: none;
+  }
 
 
-    .grade {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-    }
+  }
 
-  
-    .card-projeto  {
-      background: #1e64cc9c;
-      border-radius: 6px;
-      overflow: hidden;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      color: white;
-    
-    }
+  .avatar {
+    margin: 40px auto 0;
+    display: block;
+  }
 
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
-    }
+  .saudacao,
+  .descricao {
+    margin: 24px 0;
+    font-size: 17px;
+    text-align: center;
+  }
 
-.img-1, .img-2, .img-3, .img-4, .img-5 ,.img-6 {
-  height: 200px;
-  width: 100%;
+  .Habilidades {
+    padding: 20px 16px;
+  }
+
+  .cards {
+    flex-direction: column;
+    padding: 40px 18px 50px;
+  }
+
+  .grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
-    .corpo {
-      padding: 18px 16px 16px;
-    }
 
-    .corpo h3 {
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .corpo p {
-      font-size: 11px;
-      line-height: 1.6;
-     
-      margin-bottom: 18px;
-    }
-
-    .rodape {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .botao {
-      font-size: 11px;
-      font-weight: 600;
-      border: 1px solid;
-      border-radius: 3px;
-      padding: 8px 14px;
-      text-decoration: none;
-   color: white;
-    }
-
-    .botao:hover {
-      background-color: #0948a7e3;
-      color: #ffffff;
-    }
-
-    .linguagem {
-      font-size: 10px;
-      font-weight: 500;
-      color: black;
-      padding-right: 10px;
-    }
-
-    @media (max-width: 800px) {
-      .grade { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 520px) {
-      .grade { grid-template-columns: 1fr; }
-      .projetos { padding: 40px 18px 50px; }
-    }
