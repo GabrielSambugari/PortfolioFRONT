@@ -20,12 +20,12 @@
 body {
   min-height: 100vh;
   background-color: var(--cor-fundo);
-  font-family: "Itim", "Comic Sans MS", cursive, sans-serif;
+  font-family: "Bai Jamjuree", sans-serif;
   color: var(--cor-texto-escuro);
 }
 
 /* Títulos de seção globais (evita conflito com títulos dentro de cards) */
-body > h3,
+body>h3,
 .tecnologia h3 {
   display: flex;
   justify-content: center;
@@ -84,14 +84,15 @@ body > h3,
 }
 
 .saudacao {
-  margin: 50px;
+  margin: 0px;
   font-size: 20px;
   letter-spacing: 0.5px;
   color: var(--cor-texto-escuro);
 }
 
 .descricao {
-  margin: 22px 50px 50px 18px; /* Corrigido: antes era sobrescrito por margin: 50px */
+  margin: 22px 50px 50px 18px;
+  /* Corrigido: antes era sobrescrito por margin: 50px */
   font-size: 19px;
   line-height: 1.5;
   letter-spacing: 0.5px;
@@ -146,7 +147,8 @@ body > h3,
 
 .card {
   flex: 1;
-  min-height: 150px; /* min-height evita que o texto vaze em telas menores */
+  min-height: 150px;
+  /* min-height evita que o texto vaze em telas menores */
   border-radius: 18px;
   padding: 30px;
   transition: transform var(--transicao-padrao), box-shadow var(--transicao-padrao);
@@ -303,19 +305,19 @@ body > h3,
 }
 
 
-@media (min-width:701px ) and (max-width:1024px){
- .menu-web {
+@media (min-width:701px) and (max-width:1024px) {
+  .menu-web {
     display: none;
   }
 
   .menu-mobile {
     display: block;
-    
+
   }
 
-  
+
   .header-topo .menu-mobile a {
-    font-size: 48px; 
+    font-size: 48px;
     border-bottom: none;
   }
 
@@ -335,89 +337,96 @@ body > h3,
   }
 
   .header-topo .menu-mobile a {
-    font-size: 48px; 
+    font-size: 48px;
     border-bottom: none;
   }
 
 
-  }
+}
 
-  .avatar {
-    margin: 40px auto 0;
-    display: block;
-  }
+.avatar {
+  margin: 40px auto 0;
+  display: block;
+}
 
-  .saudacao,
-  .descricao {
-    margin: 24px 0;
-    font-size: 17px;
-    text-align: center;
-  }
+.saudacao,
+.descricao {
+  margin: 24px 0;
+  font-size: 17px;
+  text-align: center;
+}
 
-  .Habilidades {
-    padding: 20px 16px;
-  }
+.Habilidades {
+  padding: 20px 16px;
+}
 
-  .cards {
-    flex-direction: column;
-    padding: 40px 18px 50px;
-  }
+.cards {
+  flex-direction: column;
+  padding: 40px 18px 50px;
+}
 
+.grade {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+
+.corpo h3 {
+  font-size: 13px;
+  font-weight: 600px;
+  margin-bottom: 8px;
+
+}
+
+.corpo p {
+  font-size: 11px;
+  line-height: 1.6;
+
+  margin-bottom: 18px;
+}
+
+.rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.botao {
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid;
+  border-radius: 3px;
+  padding: 8px 14px;
+  text-decoration: none;
+  color: white;
+}
+
+.botao:hover {
+  background-color: #0948a7e3;
+  color: #ffffff;
+}
+
+.linguagem {
+  font-size: 10px;
+  font-weight: 500;
+  color: black;
+  padding-right: 10px;
+}
+
+@media (max-width: 800px) {
   .grade {
     grid-template-columns: repeat(2, 1fr);
   }
+}
 
+@media (max-width: 520px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
 
-    .corpo h3 {
-      font-size: 13px;
-      font-weight: 600px  ;
-      margin-bottom: 8px;
-     
-    }
-
-    .corpo p {
-      font-size: 11px;
-      line-height: 1.6;
-     
-      margin-bottom: 18px;
-    }
-
-    .rodape {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .botao {
-      font-size: 11px;
-      font-weight: 600;
-      border: 1px solid;
-      border-radius: 3px;
-      padding: 8px 14px;
-      text-decoration: none;
-   color: white;
-    }
-
-    .botao:hover {
-      background-color: #0948a7e3;
-      color: #ffffff;
-    }
-
-    .linguagem {
-      font-size: 10px;
-      font-weight: 500;
-      color: black;
-      padding-right: 10px;
-    }
-
-    @media (max-width: 800px) {
-      .grade { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 520px) {
-      .grade { grid-template-columns: 1fr; }
-      .projetos { padding: 40px 18px 50px; }
-    }
+  .projetos {
+    padding: 40px 18px 50px;
+  }
+}
 
 
 
@@ -452,7 +461,7 @@ body > h3,
     padding: 25px 28px 45px;
   }
 
- 
+
   .header-topo a {
     font-size: 16px;
   }
@@ -570,6 +579,7 @@ body > h3,
   h3 {
     padding: 20px 12px;
     text-align: center;
+
   }
 
   .cards {
@@ -649,6 +659,7 @@ body > h3,
   .corpo h3 {
     padding: 8px 0;
     font-size: 16px;
+    color: black;
   }
 
   .corpo p {
@@ -688,4 +699,3 @@ body > h3,
     padding: 18px;
   }
 }
-
