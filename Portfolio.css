@@ -366,5 +366,345 @@ body > h3,
   .grade {
     grid-template-columns: repeat(2, 1fr);
   }
+
+    .corpo h3 {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .corpo p {
+      font-size: 11px;
+      line-height: 1.6;
+     
+      margin-bottom: 18px;
+    }
+
+    .rodape {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .botao {
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid;
+      border-radius: 3px;
+      padding: 8px 14px;
+      text-decoration: none;
+   color: white;
+    }
+
+    .botao:hover {
+      background-color: #0948a7e3;
+      color: #ffffff;
+    }
+
+    .linguagem {
+      font-size: 10px;
+      font-weight: 500;
+      color: black;
+      padding-right: 10px;
+    }
+
+    @media (max-width: 800px) {
+      .grade { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 520px) {
+      .grade { grid-template-columns: 1fr; }
+      .projetos { padding: 40px 18px 50px; }
+    }
+
+/* =========================================
+   RESPONSIVIDADE
+   Desktop: acima de 1024px
+   Tablet: 768px a 1024px
+   Mobile: até 767px
+========================================= */
+
+/* Ajustes gerais para telas maiores */
+@media screen and (min-width: 1025px) {
+  .container {
+    width: 100%;
+    max-width: 1100px;
+    padding: 30px 40px 60px;
+  }
+
+  .header-topo ul {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .conteudo {
+    max-width: 950px;
+    margin: 40px auto 0;
+  }
+
+  .descricao {
+    max-width: 850px;
+  }
+
+  .cards {
+    flex-direction: row;
+  }
+
+  .grade {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* TABLET */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    width: 100%;
+    padding: 25px 28px 45px;
+  }
+
+  .header-topo ul {
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+
+  .header-topo a {
+    font-size: 16px;
+  }
+
+  .avatar {
+    display: block;
+    width: 76px;
+    margin: 65px auto 25px;
+  }
+
+  .saudacao {
+    margin: 25px 0;
+    text-align: center;
+    font-size: 22px;
+  }
+
+  .descricao {
+    margin: 25px auto;
+    max-width: 700px;
+    font-size: 18px;
+  }
+
+  .Habilidades {
+    width: min(85%, 500px);
+    padding: 20px 30px;
+    margin: 55px auto;
+  }
+
+  .cards {
+    width: calc(100% - 56px);
+    gap: 20px;
+  }
+
+  .card {
+    min-width: 0;
+    height: auto;
+    min-height: 150px;
+  }
+
+  .projetos {
+    padding: 35px 28px 50px;
+  }
+
+  .grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* MOBILE */
+@media screen and (max-width: 767px) {
+  .container {
+    width: 100%;
+    padding: 20px 18px 35px;
+  }
+
+  .header-topo ul {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+  }
+
+  .header-topo a {
+    display: inline-block;
+    font-size: 14px;
+    padding: 7px 3px;
+  }
+
+  .conteudo {
+    margin-top: 25px;
+    padding: 0;
+  }
+
+  .avatar {
+    display: block;
+    width: 70px;
+    margin: 40px auto 20px;
+  }
+
+  .saudacao {
+    margin: 20px 0;
+    text-align: center;
+    font-size: 19px;
+  }
+
+  .descricao {
+    margin: 20px 0;
+    padding: 0 2px;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .Habilidades {
+    width: calc(100% - 36px);
+    max-width: 420px;
+    margin: 35px auto;
+    padding: 20px 18px;
+    gap: 12px;
+  }
+
+  .Habilidades h2 {
+    font-size: 21px;
+    text-align: center;
+  }
+
+  .Habilidades ul {
+    padding-left: 20px;
+    line-height: 1.8;
+  }
+
+  h3 {
+    padding: 20px 12px;
+    text-align: center;
+  }
+
+  .cards {
+    width: calc(100% - 36px);
+    margin: 0 auto;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card {
+    width: 100%;
+    min-height: 130px;
+    height: auto;
+    padding: 22px;
+  }
+
+  .card h2 {
+    font-size: 20px;
+  }
+
+  .card p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .tecnologia {
+    padding: 0 18px;
+  }
+
+  .tags {
+    gap: 8px;
+  }
+
+  .tag {
+    font-size: 12px;
+    padding: 7px 11px;
+  }
+
+  .projetos {
+    padding: 30px 18px 40px;
+  }
+
+  .topo {
+    margin-bottom: 25px;
+  }
+
+  .topo h2 {
+    font-size: 25px;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .card-projeto {
+    min-width: 0;
+  }
+
+  .img-1,
+  .img-2,
+  .img-3,
+  .img-4,
+  .img-5,
+  .img-6 {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .corpo {
+    padding: 16px;
+  }
+
+  .corpo h3 {
+    padding: 8px 0;
+    font-size: 16px;
+  }
+
+  .corpo p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .rodape {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .botao {
+    font-size: 12px;
+  }
+
+  .linguagem {
+    font-size: 11px;
+  }
+}
+
+/* Celulares bem estreitos */
+@media screen and (max-width: 380px) {
+  .header-topo a {
+    font-size: 12px;
+  }
+
+  .saudacao {
+    font-size: 17px;
+  }
+
+  .Habilidades h2 {
+    font-size: 19px;
+  }
+
+  .card {
+    padding: 19px;
+  }
 }
 
