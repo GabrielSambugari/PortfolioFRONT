@@ -30,7 +30,7 @@ body > h3,
   display: flex;
   justify-content: center;
   padding: 30px;
-  color: #070707;
+  color: #000000;
 }
 
 /* ==========================================================================
@@ -367,10 +367,12 @@ body > h3,
     grid-template-columns: repeat(2, 1fr);
   }
 
+
     .corpo h3 {
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 600px  ;
       margin-bottom: 8px;
+     
     }
 
     .corpo p {
@@ -417,14 +419,9 @@ body > h3,
       .projetos { padding: 40px 18px 50px; }
     }
 
-/* =========================================
-   RESPONSIVIDADE
-   Desktop: acima de 1024px
-   Tablet: 768px a 1024px
-   Mobile: até 767px
-========================================= */
 
-/* Ajustes gerais para telas maiores */
+
+
 @media screen and (min-width: 1025px) {
   .container {
     width: 100%;
@@ -432,17 +429,8 @@ body > h3,
     padding: 30px 40px 60px;
   }
 
-  .header-topo ul {
-    width: 100%;
-    justify-content: flex-end;
-    gap: 18px;
-    flex-wrap: wrap;
-  }
 
-  .conteudo {
-    max-width: 950px;
-    margin: 40px auto 0;
-  }
+
 
   .descricao {
     max-width: 850px;
@@ -464,14 +452,7 @@ body > h3,
     padding: 25px 28px 45px;
   }
 
-  .header-topo ul {
-    width: 100%;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    padding: 0;
-  }
-
+ 
   .header-topo a {
     font-size: 16px;
   }
@@ -704,7 +685,7 @@ body > h3,
   }
 
   .card {
-    padding: 19px;
+    padding: 18px;
   }
 }
 
